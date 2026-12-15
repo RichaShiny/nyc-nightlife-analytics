@@ -2,6 +2,12 @@
 
 **Do reported complaints rise around nightlife districts after midnight?** A reproducible R + Python project with an offline, interactive storytelling dashboard, based on Richa S. Tigiripally’s STA 9750 material.
 
+## Present the short story
+
+Open [NYC after midnight](docs/midnight.html) locally in a browser. Start with the 15% bump from 11 PM to midnight, widen the comparison to four hours, then check each year and the limits of the venue comparison. Use the year selector to see how the single high-venue zone changes direction in 2019 and 2020.
+
+[Tableau workbook](docs/Midnight.twbx) contains four summary worksheets with embedded CSVs. The interactive narrative and year selector live in the HTML. Run `python3 python/story.py` after the main build to regenerate both from the 2019–2023 snapshot. Review narrative text before using different data.
+
 ## Start here
 
 Open **[docs/index.html](docs/index.html)** in a browser. No server, API key or installation is needed. Choose year, borough, observed venue group and offense group; hover charts and map zones; switch between counts and complaints per zone/day; export the filtered data. The concluding narrative updates with your selection.
